@@ -2,6 +2,6 @@
     "device":  "PROTENIC_HOME_ESP32",
     "version":  "1.0.6",
     "firmware_url":  "https://github.com/jeeva0034/protenic-firmware/releases/download/v1.0.6/PROTENIC_HOME_ESP32_v1.0.6.bin",
-    "sha256":  "b722f1ff84fc816a78c9b5bebb64b1e2a65208ac0059385d7ab5e88587b2441c",
+    "sha256":  "62e67fbdda748af6d2d9dafcd96cfa01a3bc8c5423fb407c1c6c147c0742c469",
     "mandatory":  false
 }
